@@ -1,7 +1,11 @@
- public class Motorcycle extends Vehicle implements Serviceable {
+package vehicles;
+
+import contracts.Serviceable;
+
+public class Motorcycle extends Vehicle implements Serviceable {
    private String typeOfEngine;
       
-   public Motorcycle (String brand, String model, int year, String typeOfEngine) { 
+   public Motorcycle(String brand, String model, int year, String typeOfEngine) { 
       super(brand, model, year);
       this.typeOfEngine = typeOfEngine;
    }
@@ -20,7 +24,6 @@
    public void moveLeft() { System.out.println("A Motorcycle moves Left."); }
    @Override 
    public void moveRight() { System.out.println("A Motorcycle moves Right."); }
-
 
    @Override
    public void service() {

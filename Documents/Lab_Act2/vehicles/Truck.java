@@ -1,8 +1,12 @@
- public class Truck extends Vehicle implements Serviceable {
+package vehicles;
+
+import contracts.Serviceable;
+
+public class Truck extends Vehicle implements Serviceable {
    private int numberOfWheels;
    
-   public Truck (String brand, String model, int year, int numberOfWheels) { 
-      super(brand, model, year); // Inayos ko ang order para tumugma sa Vehicle
+   public Truck(String brand, String model, int year, int numberOfWheels) { 
+      super(brand, model, year); 
       this.numberOfWheels = numberOfWheels;
    }
          
@@ -21,7 +25,6 @@
    @Override 
    public void moveRight() { System.out.println("A Truck moves Right."); }
 
-    
    @Override
    public void service() {
       System.out.println("Truck: inspect cargo brakes.");
